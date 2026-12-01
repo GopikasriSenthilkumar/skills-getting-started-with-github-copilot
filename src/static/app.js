@@ -10,7 +10,7 @@ document.addEventListener("DOMContentLoaded", () => {
       const response = await fetch("/activities", { cache: "no-store" });
       const activities = await response.json();
 
-      // Clear loading message
+      // Clear loading message 
       activitiesList.innerHTML = "";
       while (activitySelect.options.length > 1) {
         activitySelect.remove(1);
